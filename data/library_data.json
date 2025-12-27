@@ -1,0 +1,47 @@
+{
+    "bookslist": {
+        "books": {
+            "101": {
+                "Book ID": 100,
+                "Book title": "Python",
+                "Book price": 1500,
+                "Author": "John",
+                "Quantity": 5
+            },
+            "102": {
+                "Book ID": 101,
+                "Book title": "Networking",
+                "Book price": 1800,
+                "Author": "Tanenbaum",
+                "Quantity": 3
+            },
+            "1": {
+                "ISBN": 1,
+                "Book title": "ape gama",
+                "Book price": 100,
+                "Author": "gamage",
+                "Quantity": 2
+            },
+            "2": {
+                "Book ID": 2,
+                "Book title": "s",
+                "Book price": 2,
+                "Author": "ww",
+                "Quantity": 1
+            }
+        },
+        "members": {},
+        "Administrator": {
+            "1": {
+                "Name": "ss",
+                "Age": 2,
+                "Position": "1",
+                "Number": 1
+            }
+        }
+    },
+    "toreturn": {},
+    "Book_ID": 3,
+    "Member_ID": 1,
+    "Administrator_ID": 2
+}
